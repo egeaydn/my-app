@@ -2,30 +2,41 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 bg-gradient-to-br from-blue-900 to-purple-900">
+      <main className="flex flex-col gap-10 row-start-2 items-center sm:items-start">
         <Image
-          className="dark:invert"
+          className="dark:invert mb-6"
           src="/next.svg"
           alt="Next.js logo"
           width={180}
           height={38}
           priority
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
+        <h1 className="text-5xl font-extrabold text-white mb-4 text-center">Hoş Geldiniz!</h1>
+        <p className="max-w-xl text-center text-lg text-white/80 mb-8">
+          Bu proje, modern Next.js ve Tailwind CSS ile oluşturulmuş, güçlü ve yenilikçi bir React uygulamasıdır. Konsopti ve harika UI ile performans ve kullanıcı deneyimi ön planda.
+        </p>
         <div className="flex gap-4 items-center flex-col sm:flex-row">
+          <a
+            href="/konsopti"
+            className="rounded-full bg-purple-600 text-white px-6 py-3 font-semibold shadow hover:bg-purple-700 transition"
+          >
+            Konsopti
+          </a>
+          <a
+            href="/about"
+            className="rounded-full bg-blue-600 text-white px-6 py-3 font-semibold shadow hover:bg-blue-700 transition"
+          >
+            Hakkımızda
+          </a>
+        </div>
+        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left mt-8">
+          <li className="mb-2 tracking-[-.01em]">
+            Başlamak için <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">src/app/page.tsx</code> dosyasını düzenleyin.
+          </li>
+          <li className="tracking-[-.01em]">Kaydedin ve değişiklikleri anında görün.</li>
+        </ol>
+        <div className="flex gap-4 items-center flex-col sm:flex-row mt-8">
           <a
             className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
             href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
